@@ -1,11 +1,5 @@
 # Microsoft Works 2.0 for MS-DOS (Russian Edition) — Setup Utility
 
-![Platform](https://shields.io)
-![Language](https://shields.io)
-![Encoding](https://shields.io)
-![Media](https://shields.io)
-![Author](https://shields.io)
-
 A custom text-mode installer (`SETUP.BAS`) written in **Microsoft QuickBASIC 4.5** by **A. Lisitskikh** (`А. Лисицких`) for deploying a 3-floppy (1.44 MB) distribution of the Russian localization of **Microsoft Works 2.0 for MS-DOS**.
 
 ---
